@@ -24,8 +24,6 @@
     - **Responsive images**
     - **Toegankelijkheid**
 - **Could have,** functionaliteiten die tog zijn als we wat tijd over hebben `Cherry on top`
-    - 
-    - 
-    - 
+    - N.V.T.
 - **Want to have**, but will not happen this sprint, doen we niet maar is het noteren waard    
     - Icon
