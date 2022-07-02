@@ -7,15 +7,15 @@
 
 - **Must have**, functionaliteiten die absoluut essentieel zijn
     - UI-Stack **→ Matthijs**
-    - **Login → Yasser**  & **Matthijs**
+    - **Login → Yasser** 
     - **Username → Matthijs**
-    - **Join the Chat → Matthijs**
-    - **Message → Matthijs**
+    - **Join the Chat → Matthijs & Yasser**
+    - **Message → Yasser**
     - **Tijd → Matthijs**
     - Messages on separate lines **→ Yasser**
     - Offline Strategie **→ Yasser**  & **Matthijs**
     - Prevent empty messages **→ Matthijs**
-    - Styling **→ Matthijs**
+    - Styling **→ Matthijs**  & **Yasser**
     - Wiki **→ Yasser**  & **Matthijs**
     - Readme **→ Yasser**  & **Matthijs**
 - **Should have**, functionaliteiten die nodig zijn volgens de opdrachtgever `MVP!`
