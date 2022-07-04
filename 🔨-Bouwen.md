@@ -1,6 +1,6 @@
-## 👨🏼‍💻 Uitleg pseudo-code 
+## 👨🏼‍💻procsses
 
-## Code Afspraken
+
 
 ## Code
 
