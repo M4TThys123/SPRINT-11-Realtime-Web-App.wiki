@@ -20,7 +20,8 @@ loginForm.addEventListener('submit', (e) => {
 ```
 ### Broadcast
 Hier hebben we Broadcast om te sturen messages voor iedereen behalve sender 
-```
+
+```javascript
 socket.on('msg', (message) => {
         // Broadcast to everyone else (except the sender)
         socket.broadcast.emit('msg', {
