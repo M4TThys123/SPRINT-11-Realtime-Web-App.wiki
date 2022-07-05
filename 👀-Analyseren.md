@@ -1,6 +1,5 @@
-**Samenwerking**
+Voor deze opdracht zijn wij als eerste inspiratie bij andere websites gaan zoeken, ik heb hiervoor gekeken naar bol.com klanstenservice, Amazon, Whatsapp, Apple klantenservice en een aantal YouTube socket.io tutorials. Ik heb van al deze bronnen screen shots gemaakt en in een bestand XD bestand gezet.
 
-**Teamcanvas**
 
 
 **Prioritern (MoSCoW)**
