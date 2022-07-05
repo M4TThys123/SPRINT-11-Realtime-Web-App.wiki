@@ -16,20 +16,19 @@ Door een verkenning van de omgeving te maken, brengen ze in kaart in welke straa
 Coding the Curbs richt zich op het digitaliseren van de gebouwde omgeving en het multi-functioneel inrichten van die omgeving. Daardoor vinden slimme voertuigen efficiënter hun weg in de stad, wordt er ruimte gecreëerd voor voetgangers en fietsers en worden dure vierkante meters meervoudig gebruikt.
 
 ## Opdrachtomschrijving
----- CHANGE ----
-Bouw de Smart Zones pagina van de Coding the Curbs website. Hierbij ligt de focus op het ophalen en verzenden van de Smart Zones content (data) uit en naar de Coding the Curbs REST API.
+Bouw een chat pagina waarmee Coding the Curbs kan chatten met de gebruikers van hun website. Deze chat functie moet realtime zijn.
 
 ## Aanleiding
----- CHANGE ----
-De huidige website laat niet duidelijk zien wat de verschillende Smart Zones zijn. CTC wil dat er een zo duidelijk mogelijk beeld wordt weergegeven van het initiatief zodat potentiële partners en steden weten waar ze aan toe zijn voordat ze zich aansluiten aan het project.
+
+De huidige website heeft wel een contact pagina, maar dit gaat allemaal via de mail. Het lijkt FDND en Coding the Curbs een mooi initiatief om een live chat functie te maken voor hun bestaande website.
 
 ## Doelstelling
----- CHANGE ----
-Een prototype maken op basis van een user story en externe data uit een API van Coding the Curbs.
+Een realtime chat applicatie die voldoet aan de huisstijl van Coding the Curbs op basis van Socket.io package.
+
 
 ## Randvoorwaarden
----- CHANGE ----
-- Website is op basis van dynamische data uit een Coding the Curbs REST API.
+- De website is serverside
+- De website draait op socket.io
 - De eerste versie mag simpel zijn. Tijdens de volgende feedbacksessie bespreken we met de opdrachtgever welke functies we nog kunnen toevoegen.
 
 ## Oplevering
