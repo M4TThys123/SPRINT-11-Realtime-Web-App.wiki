@@ -26,3 +26,5 @@ Voor deze opdracht zijn wij als eerste inspiratie bij andere websites gaan zoeke
     - N.V.T.
 - **Want to have**, but will not happen this sprint, doen we niet maar is het noteren waard    
     - Icon
+
+Op deze prioriteiten lijst zie je alle functionaliteiten/eigenschappen die nodig zijn voor een eindproduct die voldoet aan de eisen van de werkgever. Ik heb ervoor gekozen om deze MoSCoW methode toe te passen om te kijken welke dingen belangrijker zijn dan andere. Op basis van deze lijst zijn we Issues gaan in schieten, daarbij hebben we ook de MoSCoW mee gegeven als een eigenschap.
