@@ -1,16 +1,3 @@
-## Yasser
-loginbox
-![](https://github.com/Yasser-Slaymen/Mijn-Chat-App/blob/main/wiki/schets1.jpeg?raw=true)
-login layput 
-![](https://github.com/Yasser-Slaymen/Mijn-Chat-App/blob/main/wiki/WhatsApp%20Image%202022-06-09%20at%2011.30.25%20PM%20(2).jpeg?raw=true)
-chat blok position in homepage
-![](https://github.com/Yasser-Slaymen/Mijn-Chat-App/blob/main/wiki/WhatsApp%20Image%202022-06-09%20at%2011.30.25%20PM%20(3).jpeg?raw=true)
-wirflow
-![](https://github.com/Yasser-Slaymen/Mijn-Chat-App/blob/main/wiki/WhatsApp%20Image%202022-07-03%20at%2011.45.20%20AM.jpeg)
-
-
-
-
 ## Matthijs
 Voor deze opdracht heb ik een aantal papieren & digitale schetsen gemaakt op basis van de huisstijl van de opdrachtgever: Coding the Curbs. Eerst ben ik op andere websites inspiratie gaan zoeken, ik heb hiervoor gekeken naar bol.com klanstenservice, Amazon, Whatsapp, Apple klantenservice en een aantal YouTube socket.io tutorials. Ik heb van al deze bronnen screen shots gemaakt en in een bestand XD bestand gezet.
 
@@ -56,4 +43,17 @@ In  ```Versie 8``` heb ik geëxperimenteerd met de 'aan het typen' functie.
 In  ```Versie 9``` heb ik geëxperimenteerd met het typografie, door het veranderen van het letter type van Helvetica Neue naar Avenir.
 In  ```Versie 10``` heb ik geëxperimenteerd met hiërarchie, door middel van het veranderen van de chat kleur.
 <hr>
+
+## Yasser
+loginbox
+![](https://github.com/Yasser-Slaymen/Mijn-Chat-App/blob/main/wiki/schets1.jpeg?raw=true)
+login layput 
+![](https://github.com/Yasser-Slaymen/Mijn-Chat-App/blob/main/wiki/WhatsApp%20Image%202022-06-09%20at%2011.30.25%20PM%20(2).jpeg?raw=true)
+chat blok position in homepage
+![](https://github.com/Yasser-Slaymen/Mijn-Chat-App/blob/main/wiki/WhatsApp%20Image%202022-06-09%20at%2011.30.25%20PM%20(3).jpeg?raw=true)
+wirflow
+![](https://github.com/Yasser-Slaymen/Mijn-Chat-App/blob/main/wiki/WhatsApp%20Image%202022-07-03%20at%2011.45.20%20AM.jpeg)
+
+
+
 
