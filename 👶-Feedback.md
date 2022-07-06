@@ -1,1 +1,7 @@
-Gedurende deze sprint heb ik veel samen gewerkt met Yasser & Daphne. We zaten samen in een teams groep waar ik feedback heb gegeven op Daphne’s werk. Daarnaast heb ik feedback ontvangen van Yasser & Daphne over mijn visitekaartje code. Tevens heb ik begeleiding gekregen van Beau voor het inladen van de dynamische data. We hebben contact gehad via discord. Ik had mijn scherm gedeeld en zo hebben we samen gekeken naar mijn code. De belangrijke bug die we hebben gefixt is de .src vervangen van een door een URL van images.
+Gedurende deze sprint heb ik samen gewerkt Yasser. 
+
+Voor mij is het vanzelfsprekend om andere met respect te behandelen, maar omdat ik bij mijn vorige assessment feedback heb gekregen dat ik meer om de meningen van andere moet vragen. Heb ik aan Yasser gevraagd of Hij kan omschrijven hoe het was om met mij samen te werken.
+
+Yasser:
+Ik vindt het leuk om samen met Matthijs te werken. Ik heb veel van hem kunnen leren over her organiseren van een project, doormiddel van een project board, moscow en planning. Matthijs druft initiatief te nemen en is goed in communiceren.
+
